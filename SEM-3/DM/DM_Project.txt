@@ -1,0 +1,71 @@
+collect data if GDP Measures 
+Anamoly find acceptionaly different data
+cluserig group data based on the measures 
+classification with how measure diffending the gdp
+regression we create a a predictive model accept(Measures)
+
+
+Economic growth depends on many interconnected factors, making it difficult to identify the key factors and accurately predict future growth This research uses data mining and machine learning on historical country-level economic data to discover patterns, identify major growth and risk factors, and predict future GDP growth
+
+
+We use historical GDP and macroeconomic indicators to identify patterns and build a model for predicting GDP growth.
+
+input 25 -> process -> 26 
+knowing this minimu backuo or esouces needed
+
+APPROVED
+
+Work Division
+
+Niket - 
+Abhishek - 
+Anuranjan - 
+Sumit - 
+
+For this week we want to find all data abhi shek share the all detais api and scrap.py DONE
+
+QUESTIONS
+
+Niket-- Our question is which economic indicators show similar patterns to GDP growth. We use correlation analysis to measure the strength and direction of the relationship between GDP growth and different economic indicators. We then rank the indicators based on their correlation and identify which factors have the strongest positive or negative association with GDP growth  (Association/ Corealton)
+
+
+Abhishek -- Classification of economy in high(developed), low(undeveloped), medium (developing) use classification (Classification)
+
+Sumit --  How do changes in population, poverty, and life expectancy over time relate to changes in GDP? data Minning: Time series Analysis Solution: Different years ke data se trends identify karke GDP ke historical movement ke saath compare karenge   (Time Series Analysis)
+
+Anuranjan -- “Which groups of countries show similar economic indicator patterns, and how do their GDP growth patterns differ?”  (Anmoly detection)
+
+
+FINAL QUESTIONS
+1. Which Economic Indicator shows maximum relation with Growth Rate
+->Select and clean the data (All Attribute)
+->Calculate correlation coefficients
+->Compare the results
+->Present the findings
+
+3. What will be Future GDP?
+->Factors every thing except country name, year, country code and label output='GDP in trillion
+
+4. How do changes in population and population growth rate influence GDP growth over time across different countries
+Technique: Time Series Analysis + Regression
+->Population aur GDP growth ke yearly trends compare karoge
+->Population growth rate aur GDP growth ke beech relationship analyze karoge
+->Regression se check karoge ki population growth GDP growth ko kitna explain karti hai
+
+5. How do changes in life expectancy and poverty levels affect GDP per capita over time across countries
+Technique: Time Series Analysis + Multiple Regression
+->Life expectancy aur GDP per capita ke yearly trends compare karoge
+->Poverty levels ko GDP per capita ke saath analyze karoge
+->Regression se estimate karoge ki dono indicators ka GDP per capita ke saath kya relationship hai
+
+6. Calculate the change: For every country, look at the Growth_rate column and find the difference between one year and the next year (Year_t - Year_t-1)
+Set a simple rule: If the jump or drop is more than a certain amount (for instance, if it changes by more than 5 or 10 standard units in just 1 year), flag it as an anomaly
+Check the results: Your code will likely point out real-world historical events (like Libya in 2011 during its civil war or Kuwait in 1991 after the Gulf War). You can show these as your detected anomalies
+
+7. Which countries are identified as global outliers (isolated data points) when considering all macroeconomic features combined using a distance-based or clustering approach
+->Select your features: Take the main numerical columns from your dataset (Popluation, life Expectancy, GDP IN triillion, gdp_per_capital, etc)
+->Apply a simple Data Mining model: You can use a built-in Python algorithm like Isolation Forest (from scikit-learn) or K-Means Clustering
+->Isolation Forest is literally built specifically for anomaly detection. You just feed it your dataset, and it automatically gives a score to every single row, telling you which rows are the most unusual ("isolated")
+->What it means in simple terms: Instead of checking hard-coded math rules, we let a data mining algorithm look at all the economic features together (Population, Life Expectancy, GDP, GNI, Exports, FDI) and group countries that look similar. Countries that don't fit nicely into any normal group—meaning they are sitting far away from everyone else in terms of their overall economic profile—are flagged as data mining anomalies
+
+8. Inflation Anomaly Detection in 2011–2024. finding which country shows different pattern of inflation(average inflation)

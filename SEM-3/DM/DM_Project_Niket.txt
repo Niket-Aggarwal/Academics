@@ -1,0 +1,15 @@
+1. Which Economic Indicator shows maximum relation with Growth Rate
+->Select and clean the data (All Attribute)
+->Calculate correlation coefficients
+->Compare the results
+->Present the findings
+
+done
+
+
+2. how trade and foreign investment frequently associated with high GDP growth and during which period is this association most evident
+->Select the four columns(Export,Foreign_Direct,Growth_Rate,Year)
+->Convert numerical values into categories
+->Run Apriori and examine one main rule (High_Export + High_Foreign_Direct → High_Growth)
+->Compare two time periods
+->Interpret the strongest association
